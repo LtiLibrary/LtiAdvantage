@@ -3,7 +3,9 @@ tag-template: 'v$RESOLVED_VERSION'
 # Existing tags are v4.1.0. The prefix is stripped before the version is parsed
 # and is not added twice: tag-template supplies the single leading v.
 tag-prefix: 'v'
-change-template: '- $TITLE (#$NUMBER)'
+# v8 removed $TITLE and $NUMBER from change templates. $CHANGE_REFERENCE is
+# already "#<n>" for a pull request, so the line stays "- title (#n)".
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE)'
 # A draft is never published from this file. prerelease-identifier is omitted
 # because setting one turns prerelease on.
 prerelease: false

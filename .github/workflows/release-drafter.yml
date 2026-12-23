@@ -17,7 +17,7 @@ jobs:
     steps:
       # Draft only. Publishing in the GitHub UI creates the v* tag, which is
       # what runs publish-nuget. Do not set publish or prerelease to true.
-      - uses: release-drafter/release-drafter@v7
+      - uses: release-drafter/release-drafter@v8
         with:
           publish: false
           prerelease: false
